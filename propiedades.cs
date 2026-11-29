@@ -7,6 +7,32 @@ namespace TareaLibros
         static void Main(string[] args)
         {
             Libros[] catalogo = new Libros[5];
+for (int i = 0; i < catalogo.Length; i++)
+{
+    Console.WriteLine("\n===== LIBRO " + (i + 1) + " =====");
+
+    Console.Write("Código: ");
+    string codigo = Console.ReadLine() ?? "";
+
+    Console.Write("Título: ");
+    string titulo = Console.ReadLine() ?? "";
+
+    Console.Write("Autor: ");
+    string autor = Console.ReadLine() ?? "";
+
+    Console.Write("Año: ");
+    int anio = int.Parse(Console.ReadLine() ?? "0");
+
+    Console.Write("Editorial: ");
+    string editorial = Console.ReadLine() ?? "";
+
+    Console.Write("Número de páginas: ");
+    int paginas = int.Parse(Console.ReadLine() ?? "0");
+
+    catalogo[i] = new Libros(
+        codigo, titulo, autor, anio, editorial, paginas
+    );
+}
 
             catalogo[0] = new Libros(
                 "RD-001",
