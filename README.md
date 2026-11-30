@@ -1,48 +1,42 @@
 # Registro de Libros
 
+## Universidad Dominicana O&M
+
+**Asignatura:** Algoritmos Computacionales
+
 ## Descripción del proyecto
 
-Este proyecto consiste en un sistema de consola desarrollado en C# como parte de una actividad académica de la Universidad Dominicana O&M.
+Este proyecto consiste en una aplicación de consola desarrollada en C# que permite registrar la información de cinco libros utilizando clases y objetos.
 
-El programa permite registrar y almacenar información de cinco libros, utilizando clases, objetos, arreglos y archivos de texto.
+El programa solicita los datos de cada libro, muestra los registros ingresados y guarda la información en un archivo de texto llamado `Libros.txt`.
 
 ## Funcionalidades
 
 - Registrar cinco libros.
-- Solicitar los datos de cada libro por teclado.
-- Mostrar la información de los libros registrados.
-- Guardar los registros en un archivo de texto llamado `Libros.txt`.
-- Mostrar la ubicación donde se guarda el archivo.
-
-## Datos de cada libro
-
-Cada libro contiene los siguientes datos:
-
-- Código
-- Título
-- Autor
-- Año de publicación
-- Editorial
-- Número de páginas
+- Almacenar código, título, autor, año, editorial y número de páginas.
+- Mostrar los libros registrados.
+- Guardar la información en un archivo de texto.
 
 ## Tecnologías utilizadas
 
-- Lenguaje de programación: C#
-- Entorno de desarrollo: Visual Studio
-- Aplicación de consola
-- Archivos de texto (`.txt`)
+- C#
+- .NET
+- Visual Studio
 
 ## Estructura del proyecto
 
-- `Program.cs`: contiene el código principal del programa.
-- `Libros.cs`: contiene la clase y las propiedades de los libros.
-- `Evidencias/`: contiene las capturas de pantalla del funcionamiento del programa.
-- `Libros.txt`: archivo donde se almacenan los registros de los libros.
+- `Program.cs`: contiene el programa principal.
+- `Libros.cs`: contiene la clase Libros.
+- `RegistroLibros.csproj`: archivo de configuración del proyecto.
+- `Evidencias/`: contiene las capturas del funcionamiento del programa.
 
-## Autor
+## Presentado por
 
-Proyecto académico realizado para la Universidad Dominicana O&M.
+- Jharlin Guzmán Herrera — 19-MISN-2-019
+- Juan Francisco Green Basora — 26-ESON-2-008
+- Eduardo Enrique Guzmán Herrera — 26-EISN-2-24
+- Esmeralda Solivey — 26-ESON-2-010
 
 ## Repositorio
 
-[RegistroLibros - GitHub](https://github.com/jharlin89/RegistroLibros)
+[https://github.com/jharlin89/RegistroLibros](https://github.com/jharlin89/RegistroLibros)
